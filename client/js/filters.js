@@ -125,6 +125,8 @@ angular.module('cherry.filters', [])
 			case 'miss':				return 'Miss';
 			case 'intersection':		return 'Intersection';
 			case 'callable':			return 'Callable';
+			case 'mesh':				return 'Mesh';
+			case 'task':				return 'Task';
 		}
 	}
 })

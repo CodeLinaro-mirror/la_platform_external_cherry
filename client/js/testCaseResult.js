@@ -74,6 +74,8 @@ angular.module('cherry.testCaseResult', [])
 					MissShader:				{ tag: 'de-shader',			attributes: {'type': 'miss'}			},
 					IntersectionShader:		{ tag: 'de-shader',			attributes: {'type': 'intersection'}	},
 					CallableShader:			{ tag: 'de-shader',			attributes: {'type': 'callable'}		},
+					MeshShader:				{ tag: 'de-shader',			attributes: {'type': 'mesh'}			},
+					TaskShader:				{ tag: 'de-shader',			attributes: {'type': 'task'}			},
 					ShaderSource:			{ tag: 'de-shader-source'											},
 					SpirVAssemblySource:	{ tag: 'de-spirv-source'											},
 					Section:				{ tag: 'de-section'													},
